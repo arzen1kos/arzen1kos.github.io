@@ -7,10 +7,6 @@ export const PROJECT_IMAGE_REGISTRY = {
         image: "https://github.com/user-attachments/assets/2a33a655-abf0-47b1-8439-e02193796613",
         featured: true,
     },
-    "obsidian-job-application-tracker": {
-        image: "https://github.com/user-attachments/assets/262f8924-47ba-4e8a-aa38-161a360fd80a",
-        featured: true,
-    },
     "roster-orchestration-engine": {
         image: "https://github.com/user-attachments/assets/28d1ef66-3b9c-4151-9dda-f36d3451b978",
         featured: true,
