@@ -55,6 +55,14 @@ export const PROJECT_IMAGE_REGISTRY = {
         image: "https://github.com/user-attachments/assets/07bf58f0-e579-404b-a6bd-435df3811633",
         featured: true,
     },
+    "obsidian-job-application-tracker": {
+        image: "https://github.com/user-attachments/assets/262f8924-47ba-4e8a-aa38-161a360fd80a",
+        featured: true,
+    },
+    "workout-rep-manager": {
+        image: "https://github.com/user-attachments/assets/533567b9-dc44-4f3d-a980-f58faa22e6f1",
+        featured: true,
+    },
 }
 
 export const DEFAULT_PROJECT = {
